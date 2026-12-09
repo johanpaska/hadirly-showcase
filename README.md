@@ -2,7 +2,7 @@
 
 B2B white-label digital invitation and QR guestbook platform built for Wedding Organizers, Event Organizers, venues, and event vendors in Indonesia.
 
-**Live:** [hadirly.id](https://hadirly.id) · **White-Label Deployment:** [gividigital.com](https://gividigital.com) · **Partner Showcase:** [inlux.hadirly.id](https://inlux.hadirly.id)
+**Live:** [hadirly.id](https://hadirly.id) · **Partner Showcase:** [inlux.hadirly.id](https://inlux.hadirly.id)
 
 > **Note:** Hadirly is a commercial, closed-source SaaS platform. This repository contains no proprietary source code — it documents the architecture and engineering highlights for portfolio reference.
 
@@ -64,7 +64,7 @@ flowchart TB
 ## Engineering Highlights
 
 1. **Multi-Tenant White-Label & Custom Domain Routing**  
-   A single core platform powers `hadirly.id` alongside independent branded deployments (`gividigital.com`, `inlux.hadirly.id`). Tenant resolution and brand tokens run at the edge so end-clients only see the partner's brand.
+   A single core platform powers `hadirly.id` alongside independent partner domains and subdomains (such as `inlux.hadirly.id`). Tenant resolution and brand tokens run at the edge so end-clients only see the partner's brand.
 
 2. **Sub-3s Offline-Capable Event-Day Operations**  
    Reception venues frequently have unstable Wi-Fi/cellular connections. Check-in runs as a PWA with Service Worker caching, QR scanning, **VIP Arrival Web Push Alerts** (VAPID ECDSA P-256 to MC & WO devices), **Live Greeting Display**, **Seating Plan & Souvenir Tracking**, and **Bluetooth Mini Thermal Printer** output.
