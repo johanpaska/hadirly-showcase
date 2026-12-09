@@ -77,6 +77,17 @@ flowchart TB
 
 ---
 
+## Capabilities Matrix
+
+| Area | Capabilities |
+| :--- | :--- |
+| **Guest Experience** | 120+ responsive & scroll-driven 3D heritage themes, personalized guest links, RSVP & wishes, digital gift envelope, AI Guest Q&A Concierge, multi-language support |
+| **Partner Dashboard** | Visual template editor, non-expiring credit billing, client & event management, WhatsApp distribution links, affiliate/referral tracking |
+| **Event-Day Operations** | Offline-capable QR Check-In PWA (<3s scan), Live Greeting Display, VIP Arrival Web Push alerts (MC & WO), seating plan, souvenir tracking, Bluetooth thermal printer |
+| **White-Label & Edge** | Multi-tenant subdomain & custom domain routing, isolated brand tokens, Cloudflare Pages + D1 + KV + R2, HTTP/2 103 Early Hints WebP preloading |
+
+---
+
 ## Technology Stack
 
 | Layer | Technologies |
